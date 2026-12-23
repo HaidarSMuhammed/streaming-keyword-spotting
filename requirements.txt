@@ -1,0 +1,7 @@
+torch>=2.4
+torchaudio
+numpy
+soundfile
+matplotlib
+pytest
+pillow
